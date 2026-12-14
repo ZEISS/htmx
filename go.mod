@@ -24,7 +24,7 @@ require (
 	github.com/tdewolff/parse/v2 v2.25.0
 	github.com/yuin/goldmark v1.8.7
 	github.com/zeiss/pkg v0.2.4
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 )
